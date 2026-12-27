@@ -62,3 +62,4 @@ Learn one shortcut before anything else: rename Tab Stacks as you create them, a
 Vivaldi Browser 7 is developed by Vivaldi Technologies AS. Vivaldi, the Vivaldi logo, and related marks are trademarks of their respective owners. This page is an independent writeup and is not affiliated with or endorsed by Vivaldi Technologies.
 
 <!-- m:48fd4548c2 -->
+
